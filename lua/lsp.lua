@@ -1,5 +1,5 @@
 vim.lsp.enable({
-	"lua-language-server"
+	"lua_ls"
 })
 
 vim.diagnostic.config({ virtual_text = true })

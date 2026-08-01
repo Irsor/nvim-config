@@ -1,6 +1,7 @@
 print("hello")
 
+require("plugins")
 require("config")
 require("keymap")
-require("plugins")
+require("lsp")
 require("autocmd")
