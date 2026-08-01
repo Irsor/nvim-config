@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "onedark.nvim": {
+      "rev": "df4792accde9db0043121f32628bcf8e645d9aea",
+      "src": "https://github.com/navarasu/onedark.nvim"
+    }
+  }
+}
