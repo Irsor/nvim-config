@@ -24,7 +24,8 @@ vim.pack.add({
 require("mason-lspconfig").setup({
 	-- Список серверов, которые Mason будет устанавливать автоматически
 	ensure_installed = {
-		"lua_ls"
+		"lua_ls",
+		"rust_analyzer"
 	},
 
 	-- Автоматически включать установленные серверы
