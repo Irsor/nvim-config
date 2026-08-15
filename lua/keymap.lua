@@ -8,3 +8,8 @@ vim.keymap.set("n", "<leader>/", fzf.live_grep)
 
 -- убрать подсветку поиска по двойному esc
 vim.keymap.set("n", "<Esc><Esc>", ":nohlsearch<CR>")
+
+local opts = { noremap = true, silent = true }
+
+vim.keymap.set("n", "gd", "<cmd>lua vim.lsp.buf.definition()<CR>", opts)
+vim.keymap.set("n", "<leader>fo", ":lua vim.lsp.buf.format()<CR>", opts)
