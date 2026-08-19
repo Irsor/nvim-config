@@ -25,7 +25,8 @@ require("mason-lspconfig").setup({
 	-- Список серверов, которые Mason будет устанавливать автоматически
 	ensure_installed = {
 		"lua_ls",
-		"rust_analyzer"
+		"rust_analyzer",
+		"pyright",
 	},
 
 	-- Автоматически включать установленные серверы
@@ -80,17 +81,21 @@ require('fzf-lua').setup({
 
 -- 5
 vim.pack.add({
-	{ src = "https://github.com/saghen/blink.cmp", version = vim.version.range("^1") },
+	{
+		src = "https://github.com/saghen/blink.cmp",
+		version = vim.version.range("^1"),
+	},
 })
 
 require('blink.cmp').setup({
 	fuzzy = { implementation = 'prefer_rust_with_warning' },
 	signature = { enabled = true },
 	keymap = {
-		preset    = "default",
-		["<Tab>"] = { "select_and_accept", "fallback" },
-		["<CR>"]  = { "show_documentation", "fallback" },
-		["<Esc>"] = { "hide", "fallback" },
+		preset        = "default",
+		["<Tab>"]     = { "select_and_accept", "fallback" },
+		["<CR>"]      = { "show_documentation", "fallback" },
+		["<Esc>"]     = { "hide", "fallback" },
+		["<C-Space>"] = { "show", "show_documentation", "hide_documentation" }
 	},
 
 	appearance = {
